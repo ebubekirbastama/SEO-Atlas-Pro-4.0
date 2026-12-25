@@ -1,0 +1,55 @@
+SEO ATLAS PRO 4.0 — KURULUM VE KULLANIM
+=====================================
+
+1. ZIP dosyasını bir klasöre çıkartın.
+2. Chrome veya Chromium tabanlı bir tarayıcıda chrome://extensions
+   (Edge için edge://extensions) adresini açın.
+3. Geliştirici modunu etkinleştirin, “Paketlenmemiş öğe yükle” seçeneğini
+   tıklayın ve manifest.json dosyasının bulunduğu SEO-Atlas-Pro-4.0
+   klasörünü seçin. Eski sürümü devre dışı bırakın.
+4. Eklentiler menüsünden SEO Atlas Pro'yu sabitleyebilirsiniz.
+
+KULLANIM
+• Yayımlanmış bir sayfada eklenti simgesine tıklayın ve “Web sayfasını
+  analiz et” seçeneğini kullanın. İçerik, teknik SEO, Google analiz
+  seçenekleri ve arama/sosyal paylaşım önizlemesi bulunur.
+• CMS üzerinde “İçerik editörünü aç” seçeneğini kullanın. Alanlar
+  sekmesinden başlık, açıklama, metin, URL, görsel ve diğer alanları
+  eşleştirebilirsiniz. Eşleştirme ve profil site bazında saklanır.
+• Genel, e-ticaret, kurumsal/hizmet, blog ve haber profilleri
+  seçilebilir. Haber profilinde 5N1K ve bağımsız yayın etiği denetimleri
+  ayrıca sunulur. Türkçe ağırlıklı dil ve içerik kuralları kullanılır.
+• Önerileri kopyalayın veya desteklenen form alanlarına uygulayın.
+  Eklenti kaydetme/yayınlama işlemi yapmaz. Özel editörlerde kopyalama
+  yolunu kullanın. Yayımlanmış URL'yi yönlendirme planı olmadan değiştirmeyin.
+• Paneli sürükleyebilir, küçültebilir veya kapatabilirsiniz.
+  Kapattığınız paneli eklenti menüsünden yeniden açabilirsiniz.
+
+SEO DENETİMLERİ
+• İçerik: başlık, açıklama, odak ifade, slug, ara başlıklar, okunabilirlik,
+  haber profili için ayrı editoryal ipuçları.
+• Teknik: HTTP yanıtı (tarayıcı erişim sunarsa), indeks sinyalleri,
+  canonical, robots meta, HTTPS, meta refresh, viewport, HTML dili,
+  hreflang, H1 hiyerarşisi, görsel alt metni/boyutu/yüklenme durumu,
+  bağlantı metni, yapılandırılmış veri, Open Graph, Twitter kartı,
+  karışık içerik ve mevcut gezinme ölçümleri. Teknik sekmesinde isteğe
+  bağlı robots.txt, sitemap.xml ve X-Robots-Tag (HEAD) denetimi vardır.
+• Raporu panoya kopyalayabilir veya metin dosyası olarak indirebilirsiniz.
+• Google sekmesinden isteğe bağlı PageSpeed Insights mobil/masaüstü
+  analizi, Lighthouse SEO ve performans ölçümleri, mevcutsa gerçek
+  kullanıcı verileri, Search Console ve zengin sonuç denetimine erişin.
+  API kota/anahtar kısıtları Google'a bağlıdır.
+
+SINIRLAR
+• Eklenti yalnızca açık HTTP/HTTPS sekmesinde kullanıcı isteğiyle etkinleşir.
+  Tarayıcı iç sayfaları ve eklenti mağazaları gibi kısıtlı alanlarda çalışmaz.
+• Alan tanıma genel CMS yapıları için sezgiseldir. Özel sistemler,
+  kapalı Shadow DOM ve farklı kaynaklı iframe'ler manuel kopyalama
+  gerektirebilir.
+• Yerel içerik puanı arama motoru puanı değildir. Ölçülemeyen kontroller
+  puana katılmaz; teknik sonuçlar ayrı listelenir. Sabit kelime sayısı,
+  etiket ve meta anahtar kelimeler sıralama garantisi değildir.
+• Yerel analiz işlenmiş DOM'a dayanır; robots.txt ve sitemap denetimi
+  standart konumları, X-Robots-Tag ise çerezsiz HEAD yanıtını inceler.
+  URL bazında robots kuralı, sitemap adresleri, hedef bağlantı durumları
+  ve kesin indeks durumu doğrulanmaz. Search Console site sahipliği ve giriş gerektirir.

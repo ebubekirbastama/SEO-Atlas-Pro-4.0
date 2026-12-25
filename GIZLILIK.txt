@@ -1,0 +1,22 @@
+SEO ATLAS PRO 4.0 — GİZLİLİK
+
+Yerel analiz, açık sekmede ve kullanıcı eklentiyi açtığında yapılır.
+İçerik, form değeri, eşleştirme ve raporlar bir eklenti sunucusuna
+gönderilmez. Siteye göre alan eşleştirmesi, profil ve panel konumu
+tarayıcının yerel eklenti depolamasında bulunur.
+
+Site dosyaları denetimi yalnız açık onayla aynı kaynağa çerezsiz istek
+gönderir; başka kaynaklara yönlendirme izlenmez.
+
+Google PageSpeed analizi isteğe bağlıdır. Açık onaydan sonra girilen
+herkese açık URL, cihaz tercihi ve varsa API anahtarı Google'a gönderilir.
+Taslak metin ve CMS form değerleri gönderilmez. Anahtar oturum depolamasında
+saklanır. Google araçlarına yönlendirme de kullanıcının isteğiyle yapılır.
+Arama parametresi, fragment veya kimlik bilgisi taşıyan ve bilinen yönetim
+yollarındaki URL'ler gönderilmez. Yalnız yayımlanmış, paylaşılabilir URL
+girin; eklenti bir URL'nin gerçekten herkese açık olduğunu garanti edemez.
+
+İzinler: activeTab (seçilen sekme), scripting (panelin eklenmesi),
+storage (siteye özgü tercihler ve oturum anahtarı), Google API alanı
+(PageSpeed isteği). Genel site erişim izni veya sürekli arka plan taraması
+yoktur. Eklentide telemetri veya reklam bileşeni yoktur.
